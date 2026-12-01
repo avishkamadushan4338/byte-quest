@@ -6,7 +6,7 @@ export interface NavLink {
 export const primaryNavLinks: NavLink[] = [
   { label: "Programme", href: "/programme" },
   { label: "Journey", href: "/journey" },
-  { label: "Mentors", href: "/mentors" },
+  { label: "Our Team", href: "/mentors" },
   { label: "Partners", href: "/partners" },
   { label: "About", href: "/about" },
 ];
@@ -22,7 +22,7 @@ export const footerProgrammeLinks: NavLink[] = [
 ];
 
 export const footerNavLinks: NavLink[] = [
-  { label: "Mentors", href: "/mentors" },
+  { label: "Our Team", href: "/mentors" },
   { label: "Partners", href: "/partners" },
   { label: "About", href: "/about" },
 ];

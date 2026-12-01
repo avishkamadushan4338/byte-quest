@@ -1,11 +1,11 @@
 import { BecomeMentor } from "./become-mentor";
-import { Directory } from "./directory";
 import { MentorsHero } from "./hero";
+import { Team } from "./team";
 
 export const Mentors = () => (
   <main className="bg-ink">
     <MentorsHero />
-    <Directory />
+    <Team />
     <BecomeMentor />
   </main>
 );

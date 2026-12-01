@@ -1,13 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import { ComingSoonPage } from "@/components/status/coming-soon-page";
+import { Mentors } from "@/components/mentors/mentors";
 
-const MentorsRoute = () => (
-  <ComingSoonPage
-    description="Our mentor line-up is being finalised. Get notified when the mentors are announced."
-    heading="Meet the mentors, soon."
-  />
-);
+const MentorsRoute = () => <Mentors />;
 
 export const Route = createFileRoute("/mentors")({
   component: MentorsRoute,

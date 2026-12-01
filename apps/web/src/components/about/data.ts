@@ -291,7 +291,7 @@ export const obaLogoAlt =
 export const organiser: Organiser = {
   kicker: "PRESENTED BY",
   title: "St. Aloysius' College, Galle - Old Boys' Association",
-  body: "BYTE QUEST is organised by the OBA of St. Aloysius' College, Galle. Organising committee details will be published shortly.",
+  body: "BYTE QUEST is organised by the OBA of St. Aloysius' College, Galle. Meet the mentors and organising committee on the Our Team page.",
   motto: "CERTA VIRILITER",
   email: "bytequest@aloysiuscollege.lk",
 };

@@ -94,13 +94,14 @@ export const seoPages: SeoPage[] = [
     title: "Submission Guidelines",
     description: "What to submit, when, and how it is judged.",
   },
-  // Placeholder pages: no real content yet, so kept out of the index and sitemap.
   {
     path: "/mentors",
-    indexable: false,
-    title: "Mentors",
-    description: `The BYTE QUEST mentor line-up has not been announced yet. ${PLACEHOLDER_NOTE}`,
+    indexable: true,
+    title: "Our Team: Mentors & Organising Committee",
+    description:
+      "The advisors and organising committee behind BYTE QUEST, the inter-school innovation and coding programme organised by the Old Boys' Association of St. Aloysius' College, Galle.",
   },
+  // Placeholder pages: no real content yet, so kept out of the index and sitemap.
   {
     path: "/projects",
     indexable: false,

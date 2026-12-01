@@ -151,7 +151,6 @@ describe("head tags", () => {
 
   it("marks placeholder, private and unknown paths noindex without canonicals", () => {
     for (const path of [
-      "/mentors",
       "/projects",
       "/coming-soon",
       "/admin/users",
@@ -240,7 +239,7 @@ describe("structured data", () => {
       expect(node.isPartOf).toEqual({ "@id": `${ORIGIN}/#website` });
     }
 
-    for (const path of ["/mentors", "/dashboard", "/does-not-exist"]) {
+    for (const path of ["/projects", "/dashboard", "/does-not-exist"]) {
       expect(buildHeadForPath(path, ORIGIN).scripts).toHaveLength(0);
     }
   });
@@ -263,7 +262,6 @@ describe("sitemap.xml and robots.txt", () => {
   it("excludes private, placeholder and duplicate routes", () => {
     const xml = buildSitemapXml(ORIGIN);
     for (const path of [
-      "/mentors",
       "/projects",
       "/coming-soon",
       "/admin",
@@ -354,7 +352,6 @@ describe("llms.txt", () => {
       "/auth/login",
       "/apply-admin",
       "/volunteer-portal",
-      "/mentors",
       "/projects",
       "/register/volunteer",
       "/api/",

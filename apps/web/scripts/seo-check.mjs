@@ -10,6 +10,7 @@ const INDEXABLE = [
   "/programme",
   "/journey",
   "/partners",
+  "/mentors",
   "/volunteers",
   "/register/team",
   "/privacy",
@@ -18,7 +19,6 @@ const INDEXABLE = [
   "/submission-guidelines",
 ];
 const NOINDEX_PAGES = [
-  "/mentors",
   "/projects",
   "/coming-soon",
   "/this-page-does-not-exist",
