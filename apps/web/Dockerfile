@@ -7,13 +7,12 @@ RUN --mount=type=cache,target=/root/.bun/install/cache bun install --frozen-lock
 ENV NODE_ENV=production \
     SKIP_ENV_VALIDATION=1 \
     VARLOCK_SKIP_VALIDATION=1 \
-    VARLOCK_SKIP_CODEGEN=1 \
-    BETTER_AUTH_SECRET=jzhHZQmHEdvyScLuQ3vcaGUB7HNV8PJb \
-    BETTER_AUTH_URL=http://localhost:5001 \
-    ADMIN_PASSWORD=build-placeholder-not-used \
-    TURSO_DATABASE_URL=libsql://byte-quest-tenuka22.aws-ap-northeast-1.turso.io
+    VARLOCK_SKIP_CODEGEN=1
 
-RUN cd apps/web && bun run build
+# Build-only env (varlock validates it at build time) comes in as a BuildKit
+# secret, never as ENV, so no value is baked into an image layer.
+RUN --mount=type=secret,id=web_env,target=/app/apps/web/.env.local \
+    cd apps/web && bun run build
 
 FROM node:24-slim AS runner
 WORKDIR /app
